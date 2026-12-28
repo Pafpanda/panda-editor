@@ -1,1 +1,8 @@
-
+__pycache__/
+*.py[cod]
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.env
+.DS_Store
